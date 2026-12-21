@@ -1,0 +1,103 @@
+{
+  "chromium": "158.0.8127.0",
+  "player_sha256": {
+    "sky/Two.html": "e93ac9b89868f1bc827e994b86f1d97e047d40dd3e032214dccc5d7f8e18ae3b",
+    "sky/voices.js": "2ab394b796076abc285ec057a88c33d46eb4dd70415cb2bac1561b87dc69e5f9",
+    "listen/Called.html": "6f01c06037c7cd8b6c269ab24bd558b82d46fe8802bd59392a3606ee62b398ac",
+    "listen/doors.js": "64f0057b251499c51c8849e5e791336ff615e7dd64f28a5cf9dde5b48c729388",
+    "listen/Half.html": "ee63630342e08ca567da3d7625c62ee80490e19c4755edc18ce8f0ea95192ee3"
+  },
+  "sky": [
+    {
+      "sample": 91776,
+      "zero": 1920,
+      "phase": 89856,
+      "cycles": 0,
+      "rate": 48000,
+      "gate": 0,
+      "sameSources": true,
+      "fluteNonzeroBefore": 130218,
+      "rawNonzeroBefore": 179196,
+      "rawVsElapsedMismatches": 0,
+      "outputNonzeroBefore": 0,
+      "outputNonzeroAfter": 961442,
+      "seekMismatches": 0,
+      "restartMismatches": 1159455
+    },
+    {
+      "sample": 614016,
+      "zero": 1920,
+      "phase": 89856,
+      "cycles": 1,
+      "rate": 48000,
+      "gate": 0,
+      "sameSources": true,
+      "fluteNonzeroBefore": 976762,
+      "rawNonzeroBefore": 1025146,
+      "rawVsElapsedMismatches": 0,
+      "outputNonzeroBefore": 0,
+      "outputNonzeroAfter": 115492,
+      "seekMismatches": 0,
+      "restartMismatches": 115948
+    }
+  ],
+  "doors": {
+    "unshifted": {
+      "differences": 0,
+      "first": null,
+      "gapA": 48812,
+      "gapB": 48812
+    },
+    "shifted": {
+      "differences": 857726,
+      "first": 89761,
+      "gapA": 0,
+      "gapB": 48812
+    },
+    "withMessage": {
+      "differences": 0,
+      "first": null,
+      "gapA": 0,
+      "gapB": 0
+    },
+    "earlyAcrossControls": {
+      "differences": 0,
+      "first": null,
+      "gapA": 0,
+      "gapB": 0
+    },
+    "lateAcrossControls": {
+      "differences": 0,
+      "first": null,
+      "gapA": 48812,
+      "gapB": 48812
+    }
+  },
+  "bell": {
+    "dry": {
+      "flute_shifted_enter_1": "dd676f311351897e63eb796316efee600758ce03e67060e381724e7aa0876138",
+      "flute_shifted_enter_2": "6a17d6f5da9cc474fab193c5345004e0cfdae3212d9c050436b11bdaf8ad6cc4",
+      "hum_shifted_enter_1": "6a17d6f5da9cc474fab193c5345004e0cfdae3212d9c050436b11bdaf8ad6cc4",
+      "hum_shifted_enter_2": "dd676f311351897e63eb796316efee600758ce03e67060e381724e7aa0876138"
+    },
+    "repairs": [
+      "b888f3ab040881e6476a8728e5786d1b767a4d82424054415e679e409de8d92b",
+      "dfc3602606cb774022b63f46e1314e11d1db51f9d3cc92aedbfb09f60eef8006",
+      "dfc3602606cb774022b63f46e1314e11d1db51f9d3cc92aedbfb09f60eef8006",
+      "b888f3ab040881e6476a8728e5786d1b767a4d82424054415e679e409de8d92b",
+      "dfc3602606cb774022b63f46e1314e11d1db51f9d3cc92aedbfb09f60eef8006",
+      "b888f3ab040881e6476a8728e5786d1b767a4d82424054415e679e409de8d92b",
+      "b888f3ab040881e6476a8728e5786d1b767a4d82424054415e679e409de8d92b",
+      "dfc3602606cb774022b63f46e1314e11d1db51f9d3cc92aedbfb09f60eef8006"
+    ],
+    "swapped": [
+      0,
+      0
+    ],
+    "swappedWithBell": [
+      107515,
+      107515
+    ],
+    "entryOnly": 1040264
+  }
+}

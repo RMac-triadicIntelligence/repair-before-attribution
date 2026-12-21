@@ -1,0 +1,172 @@
+{
+  "steps": 32,
+  "step_frames": 16320,
+  "stem_energy_sum": 23711869225482,
+  "channel_samples": 1044480,
+  "energy": {
+    "distinct": 32,
+    "largest_class": 1,
+    "uniquely_decoded_pairs": 1024,
+    "ambiguous_offsets": [],
+    "nearest_offsets": [
+      13,
+      19
+    ],
+    "minimum_gap": "164720158",
+    "minimum_gap_in_reference_units": 6.946738632607808e-06,
+    "unique": 1024,
+    "abstain": 0,
+    "incorrect": 0,
+    "correct_actions": 2048,
+    "nonzero_correct_actions": 1984
+  },
+  "correlation": {
+    "distinct": 32,
+    "largest_class": 1,
+    "uniquely_decoded_pairs": 1024,
+    "ambiguous_offsets": [],
+    "nearest_offsets": [
+      9,
+      13
+    ],
+    "minimum_gap": "36626050264274030899429/360941534456955632022092300",
+    "minimum_gap_in_reference_units": 0.00010147363705143748,
+    "unique": 1024,
+    "abstain": 0,
+    "incorrect": 0,
+    "correct_actions": 2048,
+    "nonzero_correct_actions": 1984
+  },
+  "rounded_energy": {
+    "one_over_100": {
+      "distinct": 12,
+      "largest_class": 13,
+      "uniquely_decoded_pairs": 128,
+      "ambiguous_offsets": [
+        [
+          0,
+          1,
+          2,
+          3,
+          7,
+          13,
+          18,
+          19,
+          23,
+          24,
+          29,
+          30,
+          31
+        ],
+        [
+          4,
+          20
+        ],
+        [
+          5,
+          21
+        ],
+        [
+          6,
+          22
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          10,
+          26
+        ],
+        [
+          11,
+          16
+        ],
+        [
+          12,
+          17,
+          28
+        ]
+      ]
+    },
+    "one_over_1000": {
+      "distinct": 25,
+      "largest_class": 4,
+      "uniquely_decoded_pairs": 672,
+      "ambiguous_offsets": [
+        [
+          0,
+          7,
+          23,
+          31
+        ],
+        [
+          3,
+          18,
+          29
+        ],
+        [
+          8,
+          24
+        ],
+        [
+          13,
+          19
+        ]
+      ]
+    },
+    "one_over_10000": {
+      "distinct": 31,
+      "largest_class": 2,
+      "uniquely_decoded_pairs": 960,
+      "ambiguous_offsets": [
+        [
+          13,
+          19
+        ]
+      ]
+    }
+  },
+  "baseline": {
+    "always_zero_correct": 32,
+    "advance_both_one_aligned_after": 32,
+    "advance_both_one_repaired_initially_broken": 0
+  },
+  "half_turn_decision": [
+    {
+      "flute": 0,
+      "hum": 0,
+      "rest3": false,
+      "rest6": false,
+      "turn_one": false
+    },
+    {
+      "flute": 0,
+      "hum": 16,
+      "rest3": true,
+      "rest6": false,
+      "turn_one": true
+    },
+    {
+      "flute": 16,
+      "hum": 0,
+      "rest3": false,
+      "rest6": true,
+      "turn_one": true
+    },
+    {
+      "flute": 16,
+      "hum": 16,
+      "rest3": false,
+      "rest6": false,
+      "turn_one": false
+    }
+  ],
+  "attribution": {
+    "nonzero_histories": 1984,
+    "nonaligned_pairs": 992,
+    "hidden_advance_ambiguous_histories": 1984,
+    "known_advance_unique_histories": 1920,
+    "known_advance_ambiguous_histories": 64
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "wav_sha256": {
+    "First.wav": "f58f92d1fdb9f4e012dc1ed8d04611476f76b6b52f8edbf567210df99fcf8031",
+    "Second.wav": "de16642cc6c71cc01ee1c6a6c425bc7cd722c5d886898597ea8ad4de54866ebc"
+  },
+  "frames_per_second": 48000,
+  "frames_per_loop": 522240,
+  "channel_samples_per_mix": 1044480,
+  "phase_key": "Flute then hum. 0 starts in verse one and 1 starts in verse two.",
+  "test": "At least one second of exact stereo silence anywhere in the circular mix.",
+  "longest_silent_run_frames": {
+    "00": 74,
+    "01": 49019,
+    "10": 49019,
+    "11": 74
+  },
+  "pairwise_different_channel_samples": {
+    "00_vs_01": 1035458,
+    "00_vs_10": 1040322,
+    "00_vs_11": 1040298,
+    "01_vs_10": 1040264,
+    "01_vs_11": 1040322,
+    "10_vs_11": 1035458
+  },
+  "indistinguishable_unmarked_histories": [
+    {
+      "flute_shifted_entry": 0,
+      "hum_shifted_entry": 1,
+      "different_channel_samples": 0
+    },
+    {
+      "flute_shifted_entry": 1,
+      "hum_shifted_entry": 0,
+      "different_channel_samples": 0
+    }
+  ],
+  "histories": [
+    {
+      "shifted": "flute",
+      "entry": 0,
+      "unmarked_phase": "10",
+      "actions": {
+        "none": {
+          "phase": "10",
+          "aligned": false
+        },
+        "flute": {
+          "phase": "00",
+          "aligned": true
+        },
+        "hum": {
+          "phase": "11",
+          "aligned": true
+        },
+        "both": {
+          "phase": "01",
+          "aligned": false
+        }
+      }
+    },
+    {
+      "shifted": "flute",
+      "entry": 1,
+      "unmarked_phase": "01",
+      "actions": {
+        "none": {
+          "phase": "01",
+          "aligned": false
+        },
+        "flute": {
+          "phase": "11",
+          "aligned": true
+        },
+        "hum": {
+          "phase": "00",
+          "aligned": true
+        },
+        "both": {
+          "phase": "10",
+          "aligned": false
+        }
+      }
+    },
+    {
+      "shifted": "hum",
+      "entry": 0,
+      "unmarked_phase": "01",
+      "actions": {
+        "none": {
+          "phase": "01",
+          "aligned": false
+        },
+        "flute": {
+          "phase": "11",
+          "aligned": true
+        },
+        "hum": {
+          "phase": "00",
+          "aligned": true
+        },
+        "both": {
+          "phase": "10",
+          "aligned": false
+        }
+      }
+    },
+    {
+      "shifted": "hum",
+      "entry": 1,
+      "unmarked_phase": "10",
+      "actions": {
+        "none": {
+          "phase": "10",
+          "aligned": false
+        },
+        "flute": {
+          "phase": "00",
+          "aligned": true
+        },
+        "hum": {
+          "phase": "11",
+          "aligned": true
+        },
+        "both": {
+          "phase": "01",
+          "aligned": false
+        }
+      }
+    }
+  ],
+  "aligned_after_single_shift_out_of_8": 8,
+  "aligned_after_shifting_both_out_of_4": 0
+}

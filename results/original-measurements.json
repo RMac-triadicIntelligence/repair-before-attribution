@@ -1,0 +1,134 @@
+{
+  "wav_sha256": {
+    "sky/First.wav": "f58f92d1fdb9f4e012dc1ed8d04611476f76b6b52f8edbf567210df99fcf8031",
+    "sky/Second.wav": "de16642cc6c71cc01ee1c6a6c425bc7cd722c5d886898597ea8ad4de54866ebc",
+    "reply/Guide.wav": "1e2200378edfb4e978a08a43807714598d4905960af32ff7c7e327da5e885de5"
+  },
+  "frames": 522240,
+  "channel_samples": 1044480,
+  "sample_rate_hz": 48000,
+  "verses": [
+    {
+      "flute": [
+        "D4",
+        "E4",
+        "rest",
+        "A4",
+        "F#4",
+        "E4",
+        "D4"
+      ],
+      "hum": [
+        "A3",
+        "B3",
+        "F#4",
+        "E4",
+        "D4",
+        "rest",
+        "F#4"
+      ],
+      "guide": [
+        "D4",
+        "E4",
+        "F#4",
+        "E4",
+        "D4",
+        "E4",
+        "A3"
+      ]
+    },
+    {
+      "flute": [
+        "D4",
+        "E4",
+        "F#4",
+        "A4",
+        "F#4",
+        "rest",
+        "D4"
+      ],
+      "hum": [
+        "A3",
+        "B3",
+        "rest",
+        "E4",
+        "D4",
+        "E4",
+        "F#4"
+      ],
+      "guide": [
+        "D4",
+        "E4",
+        "F#4",
+        "E4",
+        "D4",
+        "E4",
+        "A3"
+      ]
+    }
+  ],
+  "door_sample_differences": {
+    "before": 0,
+    "after": 857726,
+    "after_with_message": 0,
+    "first_different_frame_zero_based": 89761
+  },
+  "who_moved": {
+    "dry_mix_sha256": {
+      "flute_shifted_enter_1": "dd676f311351897e63eb796316efee600758ce03e67060e381724e7aa0876138",
+      "flute_shifted_enter_2": "6a17d6f5da9cc474fab193c5345004e0cfdae3212d9c050436b11bdaf8ad6cc4",
+      "hum_shifted_enter_1": "6a17d6f5da9cc474fab193c5345004e0cfdae3212d9c050436b11bdaf8ad6cc4",
+      "hum_shifted_enter_2": "dd676f311351897e63eb796316efee600758ce03e67060e381724e7aa0876138"
+    },
+    "repairs": [
+      {
+        "shifted": "flute",
+        "entry_verse": 1,
+        "repair": "flute",
+        "restored_verse": 1
+      },
+      {
+        "shifted": "flute",
+        "entry_verse": 1,
+        "repair": "hum",
+        "restored_verse": 2
+      },
+      {
+        "shifted": "flute",
+        "entry_verse": 2,
+        "repair": "flute",
+        "restored_verse": 2
+      },
+      {
+        "shifted": "flute",
+        "entry_verse": 2,
+        "repair": "hum",
+        "restored_verse": 1
+      },
+      {
+        "shifted": "hum",
+        "entry_verse": 1,
+        "repair": "flute",
+        "restored_verse": 2
+      },
+      {
+        "shifted": "hum",
+        "entry_verse": 1,
+        "repair": "hum",
+        "restored_verse": 1
+      },
+      {
+        "shifted": "hum",
+        "entry_verse": 2,
+        "repair": "flute",
+        "restored_verse": 1
+      },
+      {
+        "shifted": "hum",
+        "entry_verse": 2,
+        "repair": "hum",
+        "restored_verse": 2
+      }
+    ]
+  }
+}

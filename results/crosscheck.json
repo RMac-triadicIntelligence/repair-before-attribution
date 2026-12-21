@@ -1,0 +1,41 @@
+{
+  "isolated_energy_sum": 23711869225482,
+  "isolated_lag_sum": 3443719657989,
+  "energy": {
+    "distinct": 32,
+    "minimum_gap": "164720158",
+    "nearest_offsets": [
+      13,
+      19
+    ]
+  },
+  "correlation": {
+    "distinct": 32,
+    "minimum_gap": "36626050264274030899429/360941534456955632022092300",
+    "nearest_offsets": [
+      9,
+      13
+    ]
+  },
+  "rounded_by_denominator": {
+    "100": {
+      "distinct": 12,
+      "largest_class": 13,
+      "uniquely_decoded_pairs": 128
+    },
+    "1000": {
+      "distinct": 25,
+      "largest_class": 4,
+      "uniquely_decoded_pairs": 672
+    },
+    "10000": {
+      "distinct": 31,
+      "largest_class": 2,
+      "uniquely_decoded_pairs": 960
+    }
+  },
+  "verified_pairs": 1024,
+  "hidden_ambiguous": 1984,
+  "disclosed_ambiguous": 64,
+  "disclosed_identified": 1920
+}
