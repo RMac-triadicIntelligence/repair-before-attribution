@@ -43,6 +43,20 @@ For example, on a 32-step clock a flute at 5 and a hum at 12 could have started 
 
 **Boundary.** If the nonzero advance $k$ is supplied, a hum move gives $d=k$ and a flute move gives $d=-k$. The choices coincide exactly when $2k=0$. For odd $n$ there is no nonzero exception. For even $n$ the sole exception is the half-turn. A reliable marker of the original common entry can distinguish the two histories when the current positions are identifiable. Access to an external reset, repeated feedback or different objectives changes the decision problem.
 
+## A third voice
+
+**A third voice.** Let a third part join under the same rule: all parts start from one unknown position and exactly one advances by an unknown nonzero amount. Two parts still agree, their position is the start, and the part that differs is the mover. On the 32-step clock this identifies the mover in all 2,976 histories. With two parts the same evidence identifies the mover in none of 1,984.
+
+The answer rests on the premise that one part moved. If two parts advance together by the same amount, the same reading names the part that stayed.
+
+In general, suppose at least one and at most *m* of *k* ≥ 2 parts moved. The movers can always be identified exactly when *k* ≥ 2*m* + 1. *Proof.* Under any start that fits, at least *k* − *m* parts are still there. Two different starts would need 2(*k* − *m*) ≤ *k*, so *k* ≤ 2*m*. Conversely, when *k* ≤ 2*m*, place half the parts, rounded up, at one position and the rest at another. Either position can be the start, and the two answers name different movers. Repair needs no such condition, because the present gaps are enough.
+
+| Information given | Mover identified | Mover unknown |
+|---|---:|---:|
+| Current pair, advance hidden | 0 | 1,984 |
+| Current pair, advance known | 1,920 | 64 |
+| Three voices, advance hidden | 2,976 | 0 |
+
 ## What the original two-verse piece established
 
 The loop has 522,240 stereo frames at 48 kHz. A half-turn lasts 5.44 seconds. Two possible movers and two possible entries give four histories. Swapping the mover and the entry together produced zero differences in both comparisons of 1,044,480 channel values. In the original player a bell keyed to the original opening verse distinguished those pairs, changing 107,515 channel samples in each. The bell is supplied timing information.
@@ -90,5 +104,7 @@ This work concerns relative timing and historical attribution. Its mathematical 
 ## Context and credit
 
 Relative phase is a classical subject. See A. Singer, [Angular Synchronization by Eigenvectors and Semidefinite Programming](https://doi.org/10.1016/j.acha.2010.02.001), 2011, on recovery up to common phase. For a different observation model using two sensors see C. Knapp and G. Carter, [The Generalized Correlation Method for Estimation of Time Delay](https://doi.org/10.1109/TASSP.1976.1162830), 1976. Our construction separates a choice of action from a question of causal history in a calibrated duet.
+
+Two further families repair a fault without identifying it. In self-stabilizing systems, a system returns to a legitimate state from any state, whatever put it there: E. W. Dijkstra, "Self-stabilizing systems in spite of distributed control," *Communications of the ACM* 17(11), 643–644, 1974. Degenerate quantum codes can correct errors they cannot tell apart: P. W. Shor and J. A. Smolin, [Quantum error-correcting codes need not completely reveal the error syndrome](https://arxiv.org/abs/quant-ph/9604006), arXiv:quant-ph/9604006, 1996; G. Smith and J. A. Smolin, [Degenerate quantum codes for Pauli channels](https://arxiv.org/abs/quant-ph/0604107), arXiv:quant-ph/0604107, 2006. The third-voice rule rests on R. W. Hamming, "Error detecting and error correcting codes," *Bell System Technical Journal* 29(2), 147–160, 1950.
 
 Research direction and human contribution by Rusty Williams McMurray. Language collaborators made the music and listening pieces. The archived Adam controllers selected contacts, KENTA supplied memory and routing, and the host also relayed messages. ChatGPT assisted with this formulation, the added tests and the writing. See the [original credits](https://github.com/RMac-triadicIntelligence/a-light-left-on/blob/main/CREDITS.md). The new tests were specified after seeing the original musical result. The local design record has no independent timestamp.
